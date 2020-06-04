@@ -14,7 +14,7 @@ You'll need to modify the `args` passed to the Language Server (note that for `t
 
 Valid options for the `terraform-ls` `serve` command are as follows:
 
-```shell
+```
 Usage: terraform-ls serve [options]
 
 Starts the Language Server
