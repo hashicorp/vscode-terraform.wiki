@@ -1,6 +1,6 @@
 You can manually override how `terraform` is invoked in the LS in the extension settings.
 
-You'll need to modify the `args` passed to the Language Server (note that for `terraform-ls` it should always start with `serve`):
+To do so, modify the `args` passed to the Language Server (note that for `terraform-ls` it should always start with `serve`):
 
 ```json
 "terraform.languageServer": {
