@@ -1,4 +1,4 @@
-Between the last 1.x version and 2.0.0, the publisher on the VS Code marketplace was changed from `mauve` to `HashiCorp`. This rename unfortunately prevents downloads of previous versions through the normal process to pin old versions in VS Code.
+There is currently an upstream bug in VS Code preventing downgrades of extension versions: https://github.com/microsoft/vscode/issues/99699#issuecomment-643379024
 
 We have uploaded some of the previous VSIX packages for manual installation on existing release tags in the repository:
 
